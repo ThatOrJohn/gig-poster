@@ -1,0 +1,6 @@
+{
+  "name": "gig-poster",
+  "private": true,
+  "scripts": { "preview": "python3 -m http.server 4173 --bind 127.0.0.1" },
+  "dependencies": { "three": "0.182.0" }
+}

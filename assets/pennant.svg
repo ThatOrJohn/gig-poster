@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Forked pennant on a weighted stand">
+  <g id="stand" fill="#172840"><path d="m19 10 5-1 6 70-5 1zM10 83l17-8 22 6-17 8z"/></g>
+  <g id="cloth">
+    <path fill="#E9624C" d="M23 14q16-10 33-3t32 1L74 26l13 9q-17 8-34 0t-28 3z"/>
+    <path fill="#F5E8C8" d="m36 17 5 1-6 12-5 1z"/>
+  </g>
+</svg>

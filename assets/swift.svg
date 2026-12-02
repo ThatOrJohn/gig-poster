@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Swift in flight">
+  <g id="wing"><path fill="#45968D" d="M53 58Q27 43 13 6q26 12 50 44z"/></g>
+  <g id="body">
+    <path fill="#172840" d="M6 73l28-21q15 3 26-9 7-9 17-6l11 7-11 5q-8 14-31 18l-21 1-13 10 5-10z"/>
+    <path fill="#E9624C" d="m78 39 16 4-15 5z"/>
+    <circle fill="#F5E8C8" cx="73" cy="42" r="2.3"/>
+  </g>
+</svg>

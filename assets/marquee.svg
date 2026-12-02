@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Corner cinema with a stepped marquee">
+  <g id="body">
+    <path fill="#172840" d="M4 78V37l44-19 42 15v45L46 91z"/>
+    <path fill="#45968D" d="M7 39l40 10v38L7 76z"/>
+    <path fill="#F5E8C8" d="M7 36l42-15 37 12-40 14z"/>
+    <path fill="#172840" d="M13 73V56l12 3v17zm17 4V61l11 3v16z"/>
+    <path fill="#F5E8C8" d="M55 57l7-2v12l-7 2zm13-4 7-2v12l-7 2z"/>
+  </g>
+  <g id="marquee">
+    <path fill="#E9624C" d="M3 42l20 5V29l6 1V18l7 2v12l5 1v19l11 3v8L3 50z"/>
+    <path fill="#F5E8C8" d="M6 46l42 11v2L6 48z"/>
+  </g>
+</svg>
