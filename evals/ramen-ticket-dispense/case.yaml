@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ramen-ticket-dispense
+expected_outcome: |
+  Two original SVGs of a ramen ticket machine, resting and paid, in a consistent flat-ink print style. The ticket is the part that changes, and the paid state differs in shape as well as color. Both read at 32 px. The reply gives a small event-driven snippet that swaps the images on payment, and preview.png shows both states at 32 px and large.

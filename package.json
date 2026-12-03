@@ -1,6 +1,20 @@
 {
   "name": "gig-poster",
+  "version": "0.3.0",
   "private": true,
-  "scripts": { "preview": "python3 -m http.server 4173 --bind 127.0.0.1" },
-  "dependencies": { "three": "0.182.0" }
+  "description": "Agent skill for Austin gig-poster style game art: five-ink SVG sprites, event-driven animation, city kits in iso/top/side, posters with lettering, and Three.js scenes.",
+  "license": "MIT",
+  "scripts": {
+    "check": "python3 scripts/check_svg.py assets/*.svg examples/taco-truck/*.svg examples/downtown/*.svg",
+    "proof": "python3 scripts/render_proof.py assets/bat.svg assets/fox.svg assets/marquee.svg assets/swift.svg assets/pennant.svg examples/taco-truck/*.svg -o proof.png",
+    "preview": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "eval": "claude plugin eval . --allow-tools Write Edit Bash --keep-temp --no-publish",
+    "eval:smoke": "claude plugin eval . --allow-tools Write Edit Bash --case market-map-pins --runs 1 --ablation none --keep-temp --no-publish",
+    "gallery": "python3 evals/gallery.py",
+    "kit": "cd examples/downtown && python3 ../../scripts/kit.py layout downtown.json --view north -o downtown-iso.svg && python3 ../../scripts/kit.py layout downtown.json --view north --backdrop -o downtown-iso-title.svg && python3 ../../scripts/kit.py layout downtown.json --projection top -o downtown-top.svg && python3 ../../scripts/kit.py layout downtown.json --projection side --view north --backdrop -o downtown-side.svg",
+    "poster": "python3 scripts/poster.py sundown -o assets/sundown-poster.svg"
+  },
+  "dependencies": {
+    "three": "^0.182.0"
+  }
 }

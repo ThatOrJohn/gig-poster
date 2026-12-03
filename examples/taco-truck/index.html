@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gig Poster · Taco truck example</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:60rem;padding:clamp(1rem,4vw,3rem);background:#F5E8C8;color:#172840;font:1rem system-ui,sans-serif}
+h1,h2{font-family:Georgia,serif}h1{font-size:clamp(2.6rem,8vw,5.5rem);letter-spacing:-.06em;line-height:.95;margin:.25em 0}
+section{border-top:4px solid;margin-top:2rem}.proofs{display:flex;flex-wrap:wrap;gap:1.5rem;align-items:end}
+figure{margin:0}figcaption{margin-top:.5rem}.ref img:first-child{width:9rem}
+.poster{width:min(100%,26rem)}.poster svg{width:100%;height:auto;display:block}
+.small svg{width:32px;height:32px;display:block}.small .halftone{display:none}
+button{margin-top:1rem;margin-right:.5rem;background:#172840;color:#F5E8C8;border:0;padding:.75rem 1rem;font:inherit;cursor:pointer}
+#status{min-height:1.5em}a{color:inherit}
+
+/* --- taco truck host styles (scoped to .taco-truck) --- */
+.taco-truck .chassis{transform-box:view-box;transform-origin:48px 78px}
+.taco-truck .hatch{transform-box:view-box;transform-origin:63px 38px;
+  transition:transform .28s cubic-bezier(.25,1.7,.5,1) .14s}
+.taco-truck.open .hatch{transform:scale(1.12,-.5)}
+.taco-truck.arriving .chassis{animation:taco-dip .52s ease-out}
+@keyframes taco-dip{0%{transform:none}30%{transform:translateY(3px) scaleY(.97)}65%{transform:translateY(-.8px)}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .taco-truck .hatch{transition:none}.taco-truck.arriving .chassis{animation:none}}
+</style></head><body><main>
+<p><a href="../../index.html">← Print proofs</a></p>
+<h1>Taco truck</h1>
+<p>A worked example of an event-driven sprite: when an order arrives the chassis dips on its axles and the coral hatch swings up into an awning. The hatch is the only coral part, and each state differs in shape as well as color. The halftone on the cab is hidden at 32 px.</p>
+<section><h2>Order arrives</h2>
+<div class="proofs">
+  <figure class="poster"><div data-truck></div><figcaption>Poster size</figcaption></figure>
+  <figure class="small"><div data-truck></div><figcaption>32 px</figcaption></figure>
+</div>
+<button id="order">Send an order</button><button id="reset">Close hatch</button>
+<p id="status" aria-live="polite">Hatch closed. Waiting for an order.</p>
+</section>
+<section><h2>Beside the references</h2><div class="proofs">
+  <figure class="ref"><img src="taco-truck-open.svg" alt="Taco truck, hatch open"><img width="32" src="taco-truck-open.svg" alt=""><figcaption>Taco truck (open)</figcaption></figure>
+  <figure class="ref"><img src="../../assets/marquee.svg" alt="Cinema"><img width="32" src="../../assets/marquee.svg" alt=""><figcaption>Corner cinema</figcaption></figure>
+  <figure class="ref"><img src="../../assets/swift.svg" alt="Swift"><img width="32" src="../../assets/swift.svg" alt=""><figcaption>Swift</figcaption></figure>
+  <figure class="ref"><img src="../../assets/pennant.svg" alt="Pennant"><img width="32" src="../../assets/pennant.svg" alt=""><figcaption>Pennant</figcaption></figure>
+</div></section>
+</main>
+<script>
+const TRUCK = `<svg class="taco-truck" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Taco truck, hatch closed">
+  <g class="sun"><circle fill="#F2B33D" cx="58" cy="44" r="36"/></g>
+  <g class="wheels">
+    <circle fill="#172840" cx="22" cy="78" r="8"/><circle fill="#F5E8C8" cx="22" cy="78" r="2.6"/>
+    <circle fill="#172840" cx="74" cy="78" r="8"/><circle fill="#F5E8C8" cx="74" cy="78" r="2.6"/>
+  </g>
+  <g class="chassis">
+    <g class="sign">
+      <path fill="#172840" d="M50 16h2.5v8H50zm8 0h2.5v8H58z"/>
+      <g transform="rotate(-9 54 12)">
+        <path fill="#2C6B66" d="M39 10a15 9.5 0 0 0 30 0z"/>
+        <path fill="#172840" d="M39.5 10.5Q41 5 44.5 8.5q2-5 5.5-.8 2.5-5 5.5 0 3-4.5 5.5 0 3-4 7.5 2.8z"/>
+      </g>
+    </g>
+    <g class="box">
+      <path fill="#2C6B66" d="M34 28l4-5h56l-4 5z"/>
+      <path fill="#172840" d="M34 28h56l4-5v42l-4 5h-4.5a14 14 0 0 0-23 0H34z"/>
+      <path fill="#F5E8C8" d="M46 38h34v17H46z"/>
+      <path fill="#2C6B66" d="M43 55h40l2 4H41z"/>
+    </g>
+    <g class="cab">
+      <path fill="#2C6B66" d="M8 48l9-14h17v36h-.5a14 14 0 0 0-23 0H8z"/>
+      <path fill="#F5E8C8" d="M13 46l6.5-9H30v9z"/>
+      <path fill="#172840" d="M3 61h8v7H3z"/>
+      <g class="halftone" fill="#F5E8C8">
+        <circle cx="15" cy="53" r=".9"/><circle cx="20" cy="53" r=".9"/><circle cx="25" cy="53" r=".9"/><circle cx="30" cy="53" r=".9"/>
+        <circle cx="17.5" cy="57.5" r=".9"/><circle cx="22.5" cy="57.5" r=".9"/><circle cx="27.5" cy="57.5" r=".9"/>
+        <circle cx="20" cy="62" r=".9"/><circle cx="25" cy="62" r=".9"/><circle cx="30" cy="62" r=".9"/>
+      </g>
+    </g>
+    <g class="hatch">
+      <path fill="#E9624C" d="M46 38h34v17H46z"/>
+    </g>
+  </g>
+</svg>`;
+const trucks = [...document.querySelectorAll('[data-truck]')].map(slot => {
+  slot.innerHTML = TRUCK; return slot.firstElementChild;
+});
+
+/* Minimum host code: call orderArrived(svg) when an order event fires. */
+function orderArrived(svg) {
+  svg.classList.remove('arriving');
+  void svg.getBoundingClientRect();           // restart the dip animation
+  svg.classList.add('arriving', 'open');      // reduced motion: CSS skips to the settled pose
+  svg.setAttribute('aria-label', 'Taco truck, hatch open: order up');
+}
+function closeHatch(svg) {
+  svg.classList.remove('arriving', 'open');
+  svg.setAttribute('aria-label', 'Taco truck, hatch closed');
+}
+
+const status = document.querySelector('#status');
+document.querySelector('#order').onclick = () => { trucks.forEach(orderArrived); status.textContent = 'Order up! Hatch open.'; };
+document.querySelector('#reset').onclick = () => { trucks.forEach(closeHatch); status.textContent = 'Hatch closed. Waiting for an order.'; };
+if (new URLSearchParams(location.search).get('state') === 'open') trucks.forEach(orderArrived);
+</script></body></html>

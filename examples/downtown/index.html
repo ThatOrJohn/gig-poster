@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gig Poster · Downtown kit</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 72rem; padding: clamp(1rem, 3vw, 2.5rem); background: #F5E8C8; color: #172840; font: 1rem system-ui, sans-serif; }
+  h1 { font: 700 clamp(2.4rem, 7vw, 4.5rem)/.95 Georgia, serif; letter-spacing: -.05em; margin: .2em 0; }
+  h2 { font: 700 1.6rem Georgia, serif; border-top: 4px solid; padding-top: .5rem; margin-top: 2.5rem; }
+  a { color: inherit; }
+  .maps { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem; }
+  figure { margin: 0; } figure img { width: 100%; height: auto; display: block; }
+  #downtown { width: 100%; aspect-ratio: 16 / 10; outline: 1px solid #17284022; }
+  button { margin-top: 1rem; background: #172840; color: #F5E8C8; border: 0; padding: .75rem 1rem; font: inherit; cursor: pointer; }
+  button:disabled { opacity: .5; }
+  code { background: #17284012; padding: .1em .3em; }
+</style>
+</head>
+<body>
+<p><a href="../../index.html">← Print proofs</a></p>
+<h1>One downtown, four ways</h1>
+<p>Every image on this page comes from one file, <code>downtown.json</code>: Congress Avenue running from the Capitol down to the bridge over the lake. <code>scripts/kit.py</code> draws it as an isometric map, a top-down map or a side-view skyline, and <code>scene.js</code> builds it in Three.js. Pick the view your game needs; the art direction stays the same.</p>
+
+<h2>2D, from <code>kit.py</code></h2>
+<div class="maps">
+  <figure><img src="downtown-iso.svg" alt="Isometric map of the downtown blocks, seen from the north"><figcaption>Isometric (<code>--view north</code>)</figcaption></figure>
+  <figure><img src="downtown-top.svg" alt="Top-down map of the downtown blocks"><figcaption>Top-down (<code>--projection top</code>)</figcaption></figure>
+  <figure><img src="downtown-side.svg" alt="Side-view skyline with a sun behind it"><figcaption>Side view with backdrop (<code>--projection side --backdrop</code>)</figcaption></figure>
+  <figure><img src="downtown-iso-title.svg" alt="Isometric downtown in front of a sunburst, for a title screen"><figcaption>Title screen (<code>--backdrop</code>)</figcaption></figure>
+</div>
+
+<h2>3D, from <code>scene.js</code></h2>
+<div id="downtown"></div>
+<button id="dusk" disabled>Dusk</button>
+<p id="status" aria-live="polite">Loading the scene… (run <code>npm install</code> and <code>npm run preview</code>, then open this page through it)</p>
+<script type="module" src="scene.js"></script>
+</body>
+</html>

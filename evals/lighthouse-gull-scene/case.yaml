@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lighthouse-gull-scene
+expected_outcome: |
+  A single index.html with an orthographic Three.js scene in flat, unlit inks: a lighthouse on a pier and a gull drawn as a flat cutout. A button click flies the gull in, passing behind the lighthouse, and it settles on the lantern room. Framing holds across aspect ratios, and with reduced motion the gull appears already perched.

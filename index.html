@@ -2,10 +2,35 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gig Poster · Print proofs</title>
 <style>
-*{box-sizing:border-box}body{margin:0 auto;max-width:60rem;padding:clamp(1rem,4vw,3rem);background:#F5E8C8;color:#172840;font:1rem system-ui,sans-serif}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(3rem,10vw,7rem);letter-spacing:-.07em;line-height:.95;margin:.25em 0}section{border-top:4px solid;margin-top:2rem}.proofs{display:flex;flex-wrap:wrap;gap:1rem}figure{margin:0;flex:1;min-width:9rem}figure img{vertical-align:bottom}figure img:first-child{width:min(65%,9rem)}figcaption{margin-top:.5rem}#corner{width:100%;height:clamp(15rem,48vw,27rem);position:relative;border:1px solid}canvas{display:block;width:100%;height:100%}#status{position:absolute;left:1em;bottom:0}button{margin-top:1rem;background:#172840;color:#F5E8C8;border:0;padding:.75rem 1rem;font:inherit;cursor:pointer}
-</style></head><body><main><h1>Gig Poster</h1><section><h2>Ink proofs</h2><div class="proofs">
+*{box-sizing:border-box}body{margin:0 auto;max-width:64rem;padding:clamp(1rem,4vw,3rem);background:#F5E8C8;color:#172840;font:1rem system-ui,sans-serif}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(3rem,10vw,7rem);letter-spacing:-.07em;line-height:.95;margin:.25em 0}section{border-top:4px solid;margin-top:2rem}.proofs{display:flex;flex-wrap:wrap;gap:1rem}figure{margin:0;flex:1;min-width:9rem}figure img{vertical-align:bottom}figure img:first-child{width:min(65%,9rem)}figcaption{margin-top:.5rem}.wide{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem;align-items:start}.wide figure img,.wide figure img:first-child{width:100%;height:auto;display:block}#corner{width:100%;height:clamp(15rem,48vw,27rem);position:relative;border:1px solid}canvas{display:block;width:100%;height:100%}#status{position:absolute;left:1em;bottom:0}a{color:inherit}button{margin-top:1rem;background:#172840;color:#F5E8C8;border:0;padding:.75rem 1rem;font:inherit;cursor:pointer}.inks{display:flex;gap:.5rem;flex-wrap:wrap}.ink{width:7rem;height:4rem;padding:.4rem;font-size:.8rem;display:flex;align-items:flex-end;border:1px solid #17284033}
+</style></head><body><main><h1>Gig Poster</h1>
+<p>Screen-printed game art in the spirit of Austin's gig posters: five inks, one moment, and pieces that fit together from a 32 px icon to a whole downtown.</p>
+<section><h2>The inks</h2><div class="inks">
+<div class="ink" style="background:#F5E8C8">Paper<br>#F5E8C8</div>
+<div class="ink" style="background:#F2B33D">Gold<br>#F2B33D</div>
+<div class="ink" style="background:#E9624C">Coral<br>#E9624C</div>
+<div class="ink" style="background:#2C6B66;color:#F5E8C8">Teal<br>#2C6B66</div>
+<div class="ink" style="background:#172840;color:#F5E8C8">Key<br>#172840</div>
+</div></section>
+<section><h2>Poster</h2><div class="wide">
+<figure><img src="assets/sundown-poster.svg" alt="Sundown poster: bats stream from a bridge across a striped sun over the hills"><figcaption>SUNDOWN, built with <code>scripts/poster.py</code> and <code>scripts/letter.py</code></figcaption></figure>
+<figure><img src="examples/downtown/downtown-iso-title.svg" alt="Isometric downtown in front of a sunburst"><figcaption>A title screen straight from the city kit</figcaption></figure>
+</div></section>
+<section><h2>Sprites</h2><div class="proofs">
+<figure><img src="assets/bat.svg" alt="Bat banking across a gold moon"><img width="32" src="assets/bat.svg" alt=""><figcaption>Bat</figcaption></figure>
+<figure><img src="assets/fox.svg" alt="Fox sitting in front of the sun"><img width="32" src="assets/fox.svg" alt=""><figcaption>Fox</figcaption></figure>
 <figure><img src="assets/marquee.svg" alt="Stepped cinema marquee"><img width="32" src="assets/marquee.svg" alt=""><figcaption>Corner cinema</figcaption></figure>
-<figure><img src="assets/swift.svg" alt="Swift with swept wing"><img width="32" src="assets/swift.svg" alt=""><figcaption>Swift</figcaption></figure>
-<figure><img src="assets/pennant.svg" alt="Forked coral pennant"><img width="32" src="assets/pennant.svg" alt=""><figcaption>Pennant</figcaption></figure>
-</div></section><section><h2>Street corner</h2><div id="corner" role="img" aria-label="A swift circles a screen-printed cinema and lands on its roof"><p id="status">Serve this page locally with Three.js installed to play the scene.</p></div>
+<figure><img src="assets/swift.svg" alt="Swift with swept wing"><img width="32" src="assets/swift.svg" alt=""><figcaption>Swift (cutout)</figcaption></figure>
+<figure><img src="assets/pennant.svg" alt="Forked coral pennant"><img width="32" src="assets/pennant.svg" alt=""><figcaption>Pennant (cutout)</figcaption></figure>
+</div></section>
+<section><h2>Event-driven sprite</h2><div class="proofs">
+<figure><img src="examples/taco-truck/taco-truck.svg" alt="Taco truck with its hatch closed"><img width="32" src="examples/taco-truck/taco-truck.svg" alt=""><figcaption>Waiting</figcaption></figure>
+<figure><img src="examples/taco-truck/taco-truck-open.svg" alt="Taco truck with its hatch propped open"><img width="32" src="examples/taco-truck/taco-truck-open.svg" alt=""><figcaption>Order up</figcaption></figure>
+</div><p><a href="examples/taco-truck/index.html">Play the order animation →</a></p></section>
+<section><h2>City kit</h2><div class="wide">
+<figure><img src="examples/downtown/downtown-iso.svg" alt="Isometric downtown map"><figcaption>Isometric</figcaption></figure>
+<figure><img src="examples/downtown/downtown-top.svg" alt="Top-down downtown map"><figcaption>Top-down</figcaption></figure>
+<figure><img src="examples/downtown/downtown-side.svg" alt="Side-view skyline at sundown"><figcaption>Side view</figcaption></figure>
+</div><p>One layout file, every projection, plus a Three.js version. <a href="examples/downtown/index.html">See downtown in 3D →</a></p></section>
+<section><h2>Street corner</h2><div id="corner" role="img" aria-label="A swift circles a screen-printed cinema and lands on its roof"><p id="status">Serve this page locally with Three.js installed to play the scene.</p></div>
 <button id="replay" disabled>Replay flight</button></section></main><script type="module" src="examples/corner.js"></script></body></html>

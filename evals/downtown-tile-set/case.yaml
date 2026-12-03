@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: downtown-tile-set
+expected_outcome: |
+  A set of isometric SVG pieces in one flat-ink print style: road tiles that connect (straight, corner, crossing), park and water tiles, and three buildings of clearly different heights, all on one grid with one light direction. preview.png shows them assembled into a block where tiles meet edge to edge and buildings sit squarely on their footprints.

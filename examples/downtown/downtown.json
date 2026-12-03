@@ -1,0 +1,169 @@
+{
+  "name": "Downtown: Congress Avenue from the Capitol to the river",
+  "ground": [
+    "PPP###PPP",
+    "PPP###PPP",
+    "RRRRRRRRR",
+    "####R####",
+    "####R####",
+    "RRRRRRRRR",
+    "##..R..##",
+    "####R####",
+    "RRRRRRRRR",
+    "WWWWBWWWW",
+    "WWWWBWWWW",
+    "PPPPRPPPP"
+  ],
+  "buildings": [
+    {
+      "at": [
+        3,
+        0
+      ],
+      "size": [
+        3,
+        2
+      ],
+      "floors": 5,
+      "roof": "dome",
+      "face": "coral",
+      "lights": 0.35,
+      "seed": 1
+    },
+    {
+      "at": [
+        0,
+        3
+      ],
+      "size": [
+        2,
+        2
+      ],
+      "floors": 20,
+      "roof": "stepped",
+      "face": "teal",
+      "lights": 0.35,
+      "seed": 2
+    },
+    {
+      "at": [
+        2,
+        3
+      ],
+      "size": [
+        2,
+        2
+      ],
+      "floors": 11,
+      "roof": "flat",
+      "face": "gold",
+      "lights": 0.3,
+      "seed": 3
+    },
+    {
+      "at": [
+        5,
+        3
+      ],
+      "size": [
+        2,
+        1
+      ],
+      "floors": 15,
+      "roof": "spire",
+      "face": "coral",
+      "lights": 0.35,
+      "seed": 4
+    },
+    {
+      "at": [
+        5,
+        4
+      ],
+      "size": [
+        2,
+        1
+      ],
+      "floors": 8,
+      "roof": "flat",
+      "face": "teal",
+      "lights": 0.4,
+      "seed": 5
+    },
+    {
+      "at": [
+        7,
+        3
+      ],
+      "size": [
+        2,
+        2
+      ],
+      "floors": 24,
+      "roof": "spire",
+      "face": "teal",
+      "lights": 0.35,
+      "seed": 6
+    },
+    {
+      "at": [
+        0,
+        6
+      ],
+      "size": [
+        2,
+        2
+      ],
+      "floors": 5,
+      "roof": "flat",
+      "face": "paper",
+      "lights": 0.4,
+      "seed": 7
+    },
+    {
+      "at": [
+        2,
+        7
+      ],
+      "size": [
+        2,
+        1
+      ],
+      "floors": 3,
+      "roof": "sign",
+      "face": "coral",
+      "lights": 0.6,
+      "seed": 8
+    },
+    {
+      "at": [
+        5,
+        7
+      ],
+      "size": [
+        2,
+        1
+      ],
+      "floors": 4,
+      "roof": "sign",
+      "face": "teal",
+      "lights": 0.6,
+      "seed": 9
+    },
+    {
+      "at": [
+        7,
+        6
+      ],
+      "size": [
+        2,
+        2
+      ],
+      "floors": 6,
+      "roof": "flat",
+      "face": "coral",
+      "lights": 0.35,
+      "seed": 10
+    }
+  ]
+}

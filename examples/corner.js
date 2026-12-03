@@ -3,7 +3,7 @@ import * as THREE from '../node_modules/three/build/three.module.js';
 const stage = document.querySelector('#corner');
 const replay = document.querySelector('#replay');
 const status = document.querySelector('#status');
-const paper = '#F5E8C8', dark = '#172840', teal = '#45968D', coral = '#E9624C';
+const paper = '#F5E8C8', dark = '#172840', teal = '#2C6B66', coral = '#E9624C';
 
 async function mount() {
   const renderer = new THREE.WebGLRenderer({ antialias: true });

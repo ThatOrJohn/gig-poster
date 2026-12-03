@@ -1,1 +1,8 @@
 node_modules/
+.DS_Store
+__pycache__/
+/proof.png
+/proof.html
+*-workspace/
+evals/results/
+evals/gallery/
